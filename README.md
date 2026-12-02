@@ -3,7 +3,7 @@ The Animal Habitat Explorer program is an Explainable AI assistant designed to h
 ## technologies Used 
 programming language: prolog
 ## Instruction
-Open SWI-Prolog (or SWISH in your browser) and load the project file (`swish 3.pl`):
+
 
 ## Team Members 
 - Lama Asaad Al-Maghamsi
