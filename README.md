@@ -3,10 +3,10 @@ The Animal Habitat Explorer program is an Explainable AI assistant designed to h
 ## technologies Used 
 programming language: prolog
 ## Instruction
-
+[l](linke-here)
 ## Team Members 
-Lama Asaad Al-Maghamsi
-Lamar ibrahim Al-maghthawi
-Razan Nayaf Alamri
-Hala Naif Al-saedi 
+- Lama Asaad Al-Maghamsi
+- Lamar ibrahim Al-maghthawi
+- Razan Nayaf Alamri
+- Hala Naif Al-saedi 
 
