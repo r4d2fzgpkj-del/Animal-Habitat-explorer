@@ -77,7 +77,9 @@ Example5: Recommend a habitat for animal
 ?- recommend _habitat(monkey, Habitat, Explanation).
 
 Expected output:
+
 Explaination = ‘Habitat matches animal profile’,
+
 Habitat = forest
 
 
