@@ -4,6 +4,7 @@ The Animal Habitat Explorer program is an Explainable AI assistant designed to h
 * Prolog: Used to build the knowledge base and classification rules.
 * SWISH: Used to write and execute the Prolog code.
 ##Animals and Their Profiles
+
 |Animal    |Climate|Habitat  |Characteristic|
 |----------|-------|---------|--------------|
 |Fish      |Cool   |Sea      |Gills         |
@@ -26,12 +27,19 @@ The system includes the following predicates:
 * classify_habitat/2: Classifies a habitat based on a given characteristic.
 * dfs_classify/2: Searches for a suitable habitat using Depth-First Search (DFS).
 ## How to Run and Execute the Code
+
 1- Open [https://swish.swi-prolog.org/](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fswish.swi-prolog.org%2F).
-2- Open and paste the project source code into the editor
+
+2- Open and paste the project source code into the editor.
+
 3- Enter a query in the query section.
+
 4- Click the Run button to execute the query.
+
 5- View the results displayed by SWISH.
-##Example Queries and Expected Results
+
+
+## Example Queries and Expected Results
 
 Example 1: Find an animal’s habitat
 
