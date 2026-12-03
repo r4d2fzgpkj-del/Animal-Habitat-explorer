@@ -42,62 +42,48 @@ The system includes the following predicates:
 ## Example Queries and Expected Results
 
 Example 1: Find an animal’s habitat
-
 ?- live_in_habitat(camel, Habitat).
 
 Expected output:
-
 Habitat = desert
 
 Example 2: Find an animal’s climate
-
 ?- live_in_climate(Animal, warm).
 
 Expected output:
-
 Animal = monkey
 Animal = pigeon
 
 Example 3: Find an animal’s characteristic
-
 ?- has_characteristic(Animal, thick_fur).
 
 Expected output:
-
 Animal = polar_bear
 
 Example 4: Is animal suited for climate and habitat 
-
 ?- is_suited_for(fish, hot, desert).
 
 Expected output:
-
 false
 
 Example5: Recommend a habitat for animal
-
 recommend _habitat(monkey, Habitat, Explanation).
 
 Expected output:
-
 Explaination = ‘Habitat matches animal profile’,
 Habitat = forest
 
 
-Example 4: Classify a habitat using a characteristic
-
+Example 6: Classify a habitat using a characteristic
 ?- classify_habitat(gills, Habitat).
 
 Expected output:
-
 Habitat = sea.
 
-Example 5: Search for a habitat using DFS
-
+Example 7: Search for a habitat using DFS
 ?- dfs_classify(thick_fur, Habitat).
 
 Expected output:
-
 Habitat = arctic.
 ## Team Members 
 - Lama Asaad Al-Maghamsi
