@@ -17,16 +17,14 @@ is_suited_for(Animal,Climate, Habitat) :- animal(Animal), animal_profile(Animal,
 recommend_habitat(Animal, Habitat, Explanation) :- animal(Animal), animal_profile(Animal,_, Habitat, _), Explanation ='Habitat matches animal profile'.
 classify_habitat(Y,Z):-has_characteristic(X,Y),live_in_habitat(X,Z).
 
-dfs_classify(Characteristic, Habitat) :-
-    Stack = [fish, monkey, polar_bear, camel, pigeon],
-    dfs_search(Stack, [], Characteristic, Habitat).
-dfs_search([], _, _, _) :-
-    fail.
-dfs_search([Animal|Rest], Closed, Characteristic, Habitat) :-    
-        (animal_profile(Animal, _, Habitat, Characteristic)
-    ->
-        true
-    ;
-        dfs_search(Rest, [Animal|Closed], Characteristic, Habitat)
-    ).
+% classify\_habitat\_stack(Characteristic, Habitat, Path, ExpandedNodes, ExpandedCount) 
+classify_habitat_stack(Char, Habitat, Path, ExpandedNodes, ExpandedCount) :-
+    findall(A, animal(A), InitialStack),
+    solve_dfs_stack(Char, InitialStack, [], Habitat, ExpandedNodes),
+    length(ExpandedNodes, ExpandedCount), append(ExpandedNodes, [Habitat], Path).
+solve_dfs_stack(Char, [CurrentAnimal|_], Visited, Habitat, FinalExpanded) :- 
+    animal_profile(CurrentAnimal, _, Habitat, Char), !, reverse([CurrentAnimal|Visited], FinalExpanded). 
+ solve_dfs_stack(Char, [CurrentAnimal|RestStack], Visited, Habitat, FinalExpanded) :- 
+    \+ animal_profile(CurrentAnimal, _, _, Char),
+    solve_dfs_stack(Char, RestStack, [CurrentAnimal|Visited], Habitat, FinalExpanded).
 
