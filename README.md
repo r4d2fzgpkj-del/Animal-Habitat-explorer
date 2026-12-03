@@ -3,9 +3,16 @@ The Animal Habitat Explorer program is an Explainable AI assistant designed to h
 ## technologies Used 
 * Prolog: Used to build the knowledge base and classification rules.
 * SWISH: Used to write and execute the Prolog code.
-#Animals and Their Profiles
+##Animals and Their Profiles
+|Animal    |Climate|Habitat  |Characteristic|
+|----------|-------|---------|--------------|
+|Fish      |Cool   |Sea      |Gills         |
+|Monkey    |Warm   |Forest   |Long tail     |
+|Polar Bear|Cold   |Arctic   |Thick fur     |
+|Camel     |Hot    |Desert   |Hump          |
+|Pigeon    |Warm   |Buildings|Wings         |
 
-# Main Features
+## Main Features
 
 The system includes the following predicates:
 
@@ -20,8 +27,51 @@ The system includes the following predicates:
 * dfs_classify/2: Searches for a suitable habitat using Depth-First Search (DFS).
 ## How to Run and Execute the Code
 1- Open [https://swish.swi-prolog.org/](https://www.google.com/url?sa=E&amp;q=https%3A%2F%2Fswish.swi-prolog.org%2F).
-2- 
+2- Open and paste the project source code into the editor
+3- Enter a query in the query section.
+4- Click the Run button to execute the query.
+5- View the results displayed by SWISH.
+##Example Queries and Expected Results
 
+Example 1: Find an animal’s habitat
+
+?- live_in_habitat(camel, Habitat).
+
+Expected output:
+
+Habitat = desert.
+
+Example 2: Find an animal’s climate
+
+?- live_in_climate(polar_bear, Climate).
+
+Expected output:
+
+Climate = cold.
+
+Example 3: Find an animal’s characteristic
+
+?- has_characteristic(monkey, Characteristic).
+
+Expected output:
+
+Characteristic = long_tail.
+
+Example 4: Classify a habitat using a characteristic
+
+?- classify_habitat(gills, Habitat).
+
+Expected output:
+
+Habitat = sea.
+
+Example 5: Search for a habitat using DFS
+
+?- dfs_classify(thick_fur, Habitat).
+
+Expected output:
+
+Habitat = arctic.
 ## Team Members 
 - Lama Asaad Al-Maghamsi
 - Lamar ibrahim Al-maghthawi
