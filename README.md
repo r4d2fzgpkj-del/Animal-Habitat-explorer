@@ -54,7 +54,8 @@ Example 2: Find an animal’s climate
 
 Expected output:
 Animal = monkey
-Animal = pigeon
+
+  Animal = pigeon
 
 Example 3: Find an animal’s characteristic
 
