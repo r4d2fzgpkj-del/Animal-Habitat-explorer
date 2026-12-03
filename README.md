@@ -74,7 +74,7 @@ false
 
 Example5: Recommend a habitat for animal
 
-?- recommend _habitat(monkey, Habitat, Explanation).
+?- recommend_habitat(monkey, Habitat, Explanation).
 
 Expected output:
 
