@@ -85,6 +85,9 @@ Example 7: Search for a habitat using DFS
 
 Expected output:
 Habitat = arctic.
+## Project Files
+
+• animal_habitat_explorer.pl: Contains the Prolog source code, animal facts, profiles and classification rules.
 ## Team Members 
 - Lama Asaad Al-Maghamsi
 - Lamar ibrahim Al-maghthawi
