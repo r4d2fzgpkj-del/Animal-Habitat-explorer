@@ -53,6 +53,7 @@ Example 2: Find an animal’s climate
 ?- live_in_climate(Animal, warm).
 
 Expected output:
+
 Animal = monkey
 
   Animal = pigeon
