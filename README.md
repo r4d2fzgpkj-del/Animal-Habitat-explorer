@@ -98,9 +98,13 @@ Example 7: Search for a habitat using DFS
 ?- classify_habitat_stack(thick_fur,Habitat,Path, ExpandedNodes,ExpandedCount).
 
 Expected output:
+
 ExpandedCount = 3,
+
 ExpandedNodes = [fish, monkey, polar_bear],
+
 Habitat = arctic,
+
 Path = [fish, monkey, polar_bear, arctic]
 ## Project Files
 
