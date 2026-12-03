@@ -3,7 +3,7 @@ The Animal Habitat Explorer program is an Explainable AI assistant designed to h
 ## technologies Used 
 * Prolog: Used to build the knowledge base and classification rules.
 * SWISH: Used to write and execute the Prolog code.
-##Animals and Their Profiles
+## Animals and Their Profiles
 
 |Animal    |Climate|Habitat  |Characteristic|
 |----------|-------|---------|--------------|
@@ -47,23 +47,42 @@ Example 1: Find an animal’s habitat
 
 Expected output:
 
-Habitat = desert.
+Habitat = desert
 
 Example 2: Find an animal’s climate
 
-?- live_in_climate(polar_bear, Climate).
+?- live_in_climate(Animal, warm).
 
 Expected output:
 
-Climate = cold.
+Animal = monkey
+Animal = pigeon
 
 Example 3: Find an animal’s characteristic
 
-?- has_characteristic(monkey, Characteristic).
+?- has_characteristic(Animal, thick_fur).
 
 Expected output:
 
-Characteristic = long_tail.
+Animal = polar_bear
+
+Example 4: Is animal suited for climate and habitat 
+
+?- is_suited_for(fish, hot, desert).
+
+Expected output:
+
+false
+
+Example5: Recommend a habitat for animal
+
+recommend _habitat(monkey, Habitat, Explanation).
+
+Expected output:
+
+Explaination = ‘Habitat matches animal profile’,
+Habitat = forest
+
 
 Example 4: Classify a habitat using a characteristic
 
