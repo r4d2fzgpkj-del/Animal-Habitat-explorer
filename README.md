@@ -85,17 +85,20 @@ Habitat = forest
 
 Example 6: Classify a habitat using a characteristic
 
-?- classify_habitat(gills, Habitat).
+?- classify_habitat(thick_fur, H).
 
 Expected output:
-Habitat = sea.
+
+Habitat = arctic
+
+false
 
 Example 7: Search for a habitat using DFS
 
 ?- dfs_classify(thick_fur, Habitat).
 
 Expected output:
-Habitat = arctic.
+Habitat = arctic
 ## Project Files
 
 • animal_habitat_explorer.pl: Contains the Prolog source code, animal facts, profiles and classification rules.
