@@ -95,10 +95,13 @@ false
 
 Example 7: Search for a habitat using DFS
 
-?- dfs_classify(thick_fur, Habitat).
+?- classify_habitat_stack(thick_fur,Habitat,Path, ExpandedNodes,ExpandedCount).
 
 Expected output:
-Habitat = arctic
+ExpandedCount = 3,
+ExpandedNodes = [fish, monkey, polar_bear],
+Habitat = arctic,
+Path = [fish, monkey, polar_bear, arctic]
 ## Project Files
 
 • animal_habitat_explorer.pl: Contains the Prolog source code, animal facts, profiles and classification rules.
