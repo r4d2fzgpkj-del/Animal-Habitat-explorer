@@ -111,7 +111,7 @@ Path = [fish, monkey, polar_bear, arctic]
 • animal_habitat_explorer.pl: Contains the Prolog source code, animal facts, profiles and classification rules.
 ## Team Members 
 - Lama Asaad Al-Maghamsi
-- Lamar ibrahim Al-maghthawi
 - Razan Nayaf Alamri
+- Lamar ibrahim Al-maghthawi
 - Hala Naif Al-saedi 
 
